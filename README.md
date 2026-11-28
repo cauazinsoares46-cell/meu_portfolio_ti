@@ -16,7 +16,7 @@ Durante minha formação, venho adquirindo conhecimentos em diferentes áreas da
 - Endereçamento IP e TCP/IP.
 - Configuração de equipamentos de rede.
 - Noções de conectividade e comunicação entre dispositivos.
-- Administração de redes.
+- Administração de rede.
 - gerência e segurança de redes.
 
 🗄️ Banco de Dados Xammp
@@ -37,9 +37,9 @@ Durante minha formação, venho adquirindo conhecimentos em diferentes áreas da
 🔧 Hardware e Software
 
 - Manutenção de computadores.
-- Identificação de problemas de hardware.
+- Identificação de problemas de hardware e software.
 - Instalação e configuração de softwares.
-- Manutenção e resolução de problemas de software.
+- Manutenção e resolução de problemas de hardware e software.
 
 🖥️ Suporte Técnico
 
