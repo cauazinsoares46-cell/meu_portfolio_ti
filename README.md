@@ -59,13 +59,13 @@ Atualmente, busco aprofundar meus conhecimentos em:
 - Gerenciamento e monitoramento de redes.
 - Segurança de redes e sistemas.
 - Banco de Dados e linguagem SQL.
-- programação em rede 
+- programação de redes.
 
 🎓 Formação Acadêmica
 
 Técnico de Nível Médio em Redes de Computadores
 
-Escola Estadual Dinarte Senador Mariz.
+IERN – Instituto Estadual de Educação Profissional, Tecnologia e Inovação do Rio Grande do Norte
 
 📜 Cursos Complementares
 
