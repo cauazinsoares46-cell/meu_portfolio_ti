@@ -95,4 +95,4 @@ Neste GitHub, pretendo compartilhar atividades, projetos e estudos desenvolvidos
 
 ---
 
-Em constante aprendizado e desenvolvimento na área de Analista de cybersegurança.
+Em constante aprendizado e desenvolvimento na área de Analista de suporte técnico.
