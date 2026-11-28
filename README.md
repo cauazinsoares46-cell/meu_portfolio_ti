@@ -16,8 +16,10 @@ Durante minha formação, venho adquirindo conhecimentos em diferentes áreas da
 - Endereçamento IP e TCP/IP.
 - Configuração de equipamentos de rede.
 - Noções de conectividade e comunicação entre dispositivos.
+- Administração de redes.
+- gerência e segurança de redes.
 
-🗄️ Banco de Dados
+🗄️ Banco de Dados Xammp
 
 - Fundamentos de banco de dados.
 - Modelagem de dados.
@@ -57,7 +59,7 @@ Atualmente, busco aprofundar meus conhecimentos em:
 - Gerenciamento e monitoramento de redes.
 - Segurança de redes e sistemas.
 - Banco de Dados e linguagem SQL.
-- Linguagens de programação.
+- programação em rede 
 
 🎓 Formação Acadêmica
 
@@ -93,9 +95,4 @@ Neste GitHub, pretendo compartilhar atividades, projetos e estudos desenvolvidos
 
 ---
 
-Em constante aprendizado e desenvolvimento na área de Analista de cybersegurança junior.
-
-
-## Stack
-
-[![My Skills](https://skillicons.dev/icons?i=py,mysql,linux)](https://skillicons.dev)
+Em constante aprendizado e desenvolvimento na área de Analista de cybersegurança.
