@@ -7,4 +7,5 @@ Sou estudante do curso Técnico Redes de Computadores, com interesse nas áreas 
 
 Durante minha formação, venho adquirindo conhecimentos em diferentes áreas da tecnologia, desenvolvendo habilidades por meio de estudos e atividades práticas.
 
+[![My Skills](https://skillicons.dev/icons?i=Linux,bash,mysql,)](https://skillicons.dev)
 
